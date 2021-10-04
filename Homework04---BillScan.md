@@ -1,0 +1,1 @@
+![](https://github.com/VerenaBoeke/SM-SQL-09-2021/blob/master/homework04-BillScan/20211004-homework04-billscan.png)
